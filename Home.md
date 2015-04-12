@@ -26,4 +26,4 @@ _This obviously suffers from the classic DI left foot/right foot problem when co
 
 Components do not cache the results of any calculations nor attempt any other performance optimisations (beyond [d3's update pattern](http://bost.ocks.org/mike/selection/)). For example, every call will recalculate everything from the supplied data. 
 
-_This may change in the future as we gather data on any real-world performance problems (and become more comfortable with ensuring re-usability)._
+_This may change in the future as we gather data on any real-world performance problems, and become more comfortable with ensuring re-usability._
