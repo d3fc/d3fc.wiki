@@ -6,7 +6,7 @@ This library is opinionated. Listed below are the conscious design decisions and
 
 **Over everything else.**
 
-Components have no internal state. They can be called on multiple selections without needing to clear down any internal state. Additionally this means that the render lifecycle is identical for creating and updating a component.
+Components have no internal state. They can be called on multiple selections without needing to clear down any internal state. Additionally, the render lifecycle is identical whether creating or updating components.
 
 _This may ultimately prove not to be a useful feature itself, but as we find our feet it is helping us make consistent implementation decisions which in turn is helping to simplify the code._
 
