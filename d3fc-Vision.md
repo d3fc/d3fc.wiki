@@ -39,6 +39,8 @@ More complex:
  * Pie / Donut (can we actually add anything here?)
  * Animation support
 
+**NOTE:** At some point we should flip-over to defaulting series to use `x` and `y` properties, rather than `date` and `close`
+
 ### d3fc-financial
 
 Quick wins:
