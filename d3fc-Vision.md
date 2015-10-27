@@ -48,3 +48,12 @@ More complex:
  * A navigator chart
  * Streaming data component (How do we handle merging streamed data with historic?)
  
+### website
+
+We have some great detail-level documentation for the components, and a few very complex examples, but little in-between. Most projects have a set of examples which are basically cut'n'paste ready solutions for a wide range of simple chart types:
+
+ * http://nvd3.org/examples/index.html
+ * http://c3js.org/examples.html
+ * http://www.amcharts.com/demos/
+
+Our examples page could be expanded to illustrate the broad range of charts that you can build with d3fc, as well as show-casing the more complex aexamples.
