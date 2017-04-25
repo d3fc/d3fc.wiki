@@ -4,6 +4,7 @@ High priority bug fixes:
 
  - [ ] remove babel-polyfill from the d3fc bundle https://github.com/d3fc/d3fc/issues/1068
  - [ ] d3fc-chart: axis tick values and tick size is not exposed https://github.com/d3fc/d3fc-chart/issues/20
+ - [ ] d3fc-element: Small gap appears between gridlines and axis ticks on window resize https://github.com/d3fc/d3fc/issues/1067
 
 Small tasks
  - [ ] integrate d3fc-brush
