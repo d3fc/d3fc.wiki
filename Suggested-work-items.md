@@ -9,7 +9,7 @@ High priority bug fixes:
 Small tasks
  - [ ] integrate d3fc-brush
  - [ ] df3c-shape: boxplot z-index issues https://github.com/d3fc/d3fc-shape/issues/16
- - [ ] Add some more examples!
+ - [ ] Add some more examples! Recreate [this](https://github.com/opencontributions/d3_canvas) with our components (and then pimp them in an issue!)
  - [ ] d3fc-random-data: set a sensible default seed https://github.com/d3fc/d3fc-random-data/issues/9
  - [ ] d3fc-group: support ordering https://github.com/d3fc/d3fc-group/issues/2
 
