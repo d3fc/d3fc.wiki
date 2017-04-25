@@ -1,0 +1,19 @@
+A group of issues / features and concepts that would be good to work on.
+
+High priority bug fixes:
+
+ - [ ] remove babel-polyfill from the d3fc bundle https://github.com/d3fc/d3fc/issues/1068
+ - [ ] d3fc-chart: axis tick values and tick size is not exposed https://github.com/d3fc/d3fc-chart/issues/20
+
+Small tasks
+ - [ ] integrate d3fc-brush
+ - [ ] df3c-shape: boxplot z-index issues https://github.com/d3fc/d3fc-shape/issues/16
+ - [ ] Add some more examples!
+ - [ ] d3fc-random-data: set a sensible default seed https://github.com/d3fc/d3fc-random-data/issues/9
+ - [ ] d3fc-group: support ordering https://github.com/d3fc/d3fc-group/issues/2
+
+Larger tasks
+ - [ ] d3fc-axis: Support rendering of labels in between ticks https://github.com/d3fc/d3fc-chart/issues/20
+ - [ ] d3fc-annotation: Implement for canvas https://github.com/d3fc/d3fc-annotation/issues/2
+ - [ ] d3fc-annotation: Correct the tick 'capturing' logic https://github.com/d3fc/d3fc-annotation/issues/8
+ - [ ] Implement d3fc-zoom
