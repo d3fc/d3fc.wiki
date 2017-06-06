@@ -18,3 +18,7 @@ Larger tasks
  - [ ] d3fc-annotation: Implement for canvas https://github.com/d3fc/d3fc-annotation/issues/2
  - [ ] d3fc-annotation: Correct the tick 'capturing' logic https://github.com/d3fc/d3fc-annotation/issues/8
  - [ ] Implement d3fc-zoom
+
+Non d3fc tasks
+ - [ ] Help out with finput
+ - [ ] Improve the author template on the SL blog
