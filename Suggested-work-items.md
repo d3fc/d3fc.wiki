@@ -22,3 +22,4 @@ Larger tasks
 Non d3fc tasks
  - [ ] Help out with finput
  - [ ] Improve the author template on the SL blog
+ - [ ] Help improve node-markdown-spellcheck, local `.spelling` files
