@@ -20,6 +20,8 @@ Larger tasks
  - [ ] Implement d3fc-zoom
 
 Non d3fc tasks
+ - [ ] Tidy up the blog categories as per https://github.com/ScottLogic/blog/issues/568
+ - [ ] Complete the work of integrating SL events into the blog https://github.com/ScottLogic/knowledge-unleashed-events/pull/26
  - [ ] Help out with finput
  - [ ] Improve the author template on the SL blog
  - [ ] Help improve node-markdown-spellcheck, local `.spelling` files
