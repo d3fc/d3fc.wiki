@@ -17,9 +17,11 @@ Small tasks
 
 Larger tasks
  - [ ] d3fc-annotation: Implement for canvas https://github.com/d3fc/d3fc-annotation/issues/2
+ - [ ] implement / create examples for some more of the techanjs chart types https://github.com/andredumas/techan.js/wiki/Gallery
  - [ ] Implement d3fc-zoom
  - [ ] d3fc-axis: Support rendering of labels in between ticks https://github.com/d3fc/d3fc-chart/issues/20
  - [ ] d3fc-annotation: Correct the tick 'capturing' logic https://github.com/d3fc/d3fc-annotation/issues/8
  - [ ] create a parallel coordinates chart https://github.com/d3fc/d3fc-chart/issues/30
  - [ ] create a multi-axis cartesian chart https://github.com/d3fc/d3fc-chart/issues/31
+ - [ ] re-create the Yahoo Finance Chart http://blog.scottlogic.com/2015/07/08/yahoo-finance-chart.html
 
