@@ -19,10 +19,3 @@ Larger tasks
  - [ ] d3fc-axis: Support rendering of labels in between ticks https://github.com/d3fc/d3fc-chart/issues/20
  - [ ] d3fc-annotation: Correct the tick 'capturing' logic https://github.com/d3fc/d3fc-annotation/issues/8
 
-
-Non d3fc tasks
- - [ ] Tidy up the blog categories as per https://github.com/ScottLogic/blog/issues/568
- - [ ] Complete the work of integrating SL events into the blog https://github.com/ScottLogic/knowledge-unleashed-events/pull/26
- - [ ] Help out with finput
- - [ ] Improve the author template on the SL blog
- - [ ] Help improve node-markdown-spellcheck, allowing local `.spelling` files
