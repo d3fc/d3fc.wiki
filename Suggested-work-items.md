@@ -1,11 +1,25 @@
 A group of issues / features and concepts that would be good to work on.
 
-High priority bug fixes:
+Open PRs:
+ - [ ] financial-feed use Promises instead of asynchronous callbacks to load data https://github.com/d3fc/d3fc-financial-feed/pull/21
+ - [ ] random-data default seed value https://github.com/d3fc/d3fc-random-data/pull/22
+
+High priority bug fixes / issues:
 
  - [x] remove babel-polyfill from the d3fc bundle https://github.com/d3fc/d3fc/issues/1068
  - [x] d3fc-chart: axis tick values and tick size is not exposed https://github.com/d3fc/d3fc-chart/issues/20
  - [x] d3fc-element: Small gap appears between gridlines and axis ticks on window resize https://github.com/d3fc/d3fc/issues/1067#
+ - [ ] random-data Expose GBM instance used by randomFinancial https://github.com/d3fc/d3fc-random-data/issues/23
+ - [ ] d3fc-series Export xyBase https://github.com/d3fc/d3fc-series/issues/56
+ - [ ] d3fc-series base.defined cannot be overwritten https://github.com/d3fc/d3fc-series/issues/57
+ - [ ] d3fc-chart memory leak https://github.com/d3fc/d3fc-chart/issues/37
+ - [ ] d3fc-chart cannot remove labels https://github.com/d3fc/d3fc-chart/issues/36
+ - [ ] d3fc-char falsy values not propagated https://github.com/d3fc/d3fc-chart/issues/35
+ - [ ] discontinuous-scale discontinuous scale doesn't work with seriesSvgBar when weekends are present in data https://github.com/d3fc/d3fc-discontinuous-scale/issues/28
+ - [ ] timezone issue relating to discontinuous scale https://github.com/d3fc/d3fc/issues/1101
  - [ ] resolve the d3fc-element v4 bundling issues https://github.com/d3fc/d3fc-element/issues/33
+ - [ ] monorepo https://github.com/d3fc/d3fc/pull/1100
+ - [ ] add warnings for missing polyfills https://github.com/d3fc/d3fc/issues/1098
 
 Small tasks
  - [x] integrate d3fc-brush
