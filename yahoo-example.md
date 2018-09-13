@@ -1,6 +1,6 @@
 https://blog.scottlogic.com/ceberhardt/assets/yahoo-finance.png versus https://bl.ocks.org/ColinEberhardt/b7dbd9fabb414f7f156507840e69b4d6/826f8ed77d739058e0430b855cc722b1fafaa5a5
 
-* [ ] Font family (looks to be using a very light font)
+* [ ] Font family (looks to be using a very light font, Helvetica Neue or Nimbus Sans)
 * [x] Legend styling (grey labels, black text, title case, transparent?)
 * [ ] Legend content (time not shown, vol & change shown)
 * [ ] Pixel snapping (doesn't look universally crisp or soft)
