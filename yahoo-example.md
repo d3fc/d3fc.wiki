@@ -20,7 +20,7 @@ https://blog.scottlogic.com/ceberhardt/assets/yahoo-finance.png versus https://b
 * [ ] Vertical band line style (dotted)
 * [ ] Vertical band axis tick (triangle)
 * [ ] Vertical band background (can't tell but ours seems to be slightly darker)
-* [ ] Vertical band sigels (can't tell but ours seems to be slightly darker)
+* [ ] Vertical band sigels ("funky icons")
 * [ ] Crosshair (not sure on yahoo styling but we should probably not use our out the box styling)
 * [ ] Watermark (figured we could have some fun with the words)
 * [ ] Blue lines at top (not sure what these are)
