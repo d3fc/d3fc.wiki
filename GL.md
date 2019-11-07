@@ -1,4 +1,4 @@
 - Concept of rect set of shaders
     - (+ve) Simplify shader code
     - (-ve) More complexity for JS
-- Interpolation
+- Line Interpolation
