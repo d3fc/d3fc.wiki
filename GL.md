@@ -2,3 +2,5 @@
     - (+ve) Simplify shader code
     - (-ve) More complexity for JS
 - Line Interpolation
+- `uScreen` done in gl or series? e.g. https://github.com/d3fc/d3fc/pull/1331/files#diff-71058d46b837d05cf773b67db48b4c6eR37
+- `lineWidth` versus `width` versus `strokeWidth`?
