@@ -14,6 +14,6 @@
     - Shader-heavy (line, area, point) / JS-heavy (bar, candlestick, ohlc, errorbar, boxplot)
 - Bar Orientation support
 
-- Line Interpolation
+- Line Interpolation (supporting step* could be done, others more challenging)
 - Not-bar Orientation support
 - Candlestick support fill/no-fill
