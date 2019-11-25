@@ -1,4 +1,5 @@
 - Use of `let` and `const` in d3fc-series for WebGL when creating variables for the gl implementations, see https://github.com/d3fc/d3fc/pull/1338#discussion_r348577454
+    - PR: https://github.com/d3fc/d3fc/pull/1342
 - Remove `getAccessors` if we're not supporting orientation.
 - Move `uScreen` into program e.g. https://github.com/d3fc/d3fc/pull/1331/files#diff-71058d46b837d05cf773b67db48b4c6eR37
 - Rename to `lineWidth` everywhere. 
