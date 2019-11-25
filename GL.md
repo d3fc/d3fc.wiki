@@ -1,9 +1,19 @@
-- Concept of rect set of shaders
-    - (+ve) Simplify shader code
-    - (-ve) More complexity for JS
-- Line Interpolation
-- `uScreen` done in gl or series? e.g. https://github.com/d3fc/d3fc/pull/1331/files#diff-71058d46b837d05cf773b67db48b4c6eR37
-- `lineWidth` versus `width` versus `strokeWidth`?
 - Use of `let` and `const` in d3fc-series for WebGL when creating variables for the gl implementations, see https://github.com/d3fc/d3fc/pull/1338#discussion_r348577454
-- Orientation support
-- `getAccessors`
+- Remove `getAccessors` if we're not supporting orientation.
+- Move `uScreen` into program e.g. https://github.com/d3fc/d3fc/pull/1331/files#diff-71058d46b837d05cf773b67db48b4c6eR37
+- Rename to `lineWidth` everywhere. 
+
+- WebGL general intro section
+- WebGL decorate section
+- Per-series changes
+    - Standard "The XXX implementation does not support this property." (Also change the seriesCanvasXXX to seriesXXX)
+
+- Concept of rect set of shaders 
+    - (+ve) Simplify shader code
+    - (-ve) More complexity for JS 
+    - Shader-heavy (line, area, point) / JS-heavy (bar, candlestick, ohlc, errorbar, boxplot)
+- Bar Orientation support
+
+- Line Interpolation
+- Not-bar Orientation support
+- Candlestick support fill/no-fill
