@@ -4,11 +4,11 @@
     - PR: https://github.com/d3fc/d3fc/pull/1343
 - [x] Move `uScreen` into program e.g. https://github.com/d3fc/d3fc/pull/1331/files#diff-71058d46b837d05cf773b67db48b4c6eR37
     - PR: https://github.com/d3fc/d3fc/pull/1344
-- [x] Rename to `lineWidth` everywhere. 
-- [x] WebGL here be dragons warning
-- [x] WebGL general intro section
-- [x] WebGL decorate section
-- [x] Per-series changes
+- [] Rename to `lineWidth` everywhere. 
+- [] WebGL here be dragons warning
+- [] WebGL general intro section
+- [] WebGL decorate section
+- [] Per-series changes
     - Standard "The XXX implementation does not support this property." (Also change the seriesCanvasXXX to seriesXXX)
 
 - Concept of rect set of shaders 
