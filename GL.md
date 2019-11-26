@@ -10,6 +10,7 @@
 - [] WebGL decorate section
 - [] Per-series changes
     - Standard "The XXX implementation does not support this property." (Also change the seriesCanvasXXX to seriesXXX)
+- [] Clean up glLine and line/baseShader (consistency)
 
 - Concept of rect set of shaders 
     - (+ve) Simplify shader code
