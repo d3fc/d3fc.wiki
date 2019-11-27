@@ -5,6 +5,7 @@
 - [x] Move `uScreen` into program e.g. https://github.com/d3fc/d3fc/pull/1331/files#diff-71058d46b837d05cf773b67db48b4c6eR37
     - PR: https://github.com/d3fc/d3fc/pull/1344
 - [] Rename to `lineWidth` everywhere. 
+    - PR: https://github.com/d3fc/d3fc/pull/1347
 - [] WebGL here be dragons warning
 - [] WebGL general intro section
 - [] WebGL decorate section
