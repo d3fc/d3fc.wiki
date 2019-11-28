@@ -6,12 +6,13 @@
     - PR: https://github.com/d3fc/d3fc/pull/1344
 - [x] Rename to `lineWidth` everywhere. 
     - PR: https://github.com/d3fc/d3fc/pull/1347
-- [] WebGL here be dragons warning
-- [] WebGL general intro section
-- [] WebGL decorate section
-- [] Per-series changes
+- [ ] WebGL here be dragons warning
+- [ ] WebGL general intro section
+- [ ] WebGL decorate section
+- [ ] Per-series changes
     - Standard "The XXX implementation does not support this property." (Also change the seriesCanvasXXX to seriesXXX)
-- [] Clean up glLine and line/baseShader (consistency)
+- [ ] Clean up glLine and line/baseShader (consistency)
+    - PR: https://github.com/d3fc/d3fc/pull/1351
 
 - Concept of rect set of shaders 
     - (+ve) Simplify shader code
