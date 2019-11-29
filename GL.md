@@ -23,3 +23,4 @@
 - Line Interpolation (supporting step* could be done, others more challenging)
 - Not-bar Orientation support
 - Candlestick support fill/no-fill
+- Non-linear scale and area (causing a change of sign for zero-crossing logic)
