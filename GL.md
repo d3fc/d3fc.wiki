@@ -24,3 +24,4 @@
 - Not-bar Orientation support
 - Candlestick support fill/no-fill
 - Non-linear scale and area (causing a change of sign for zero-crossing logic)
+- Use of decorate with WebGL series (e.g. hard to change colour for series where fill is not currently supported)
